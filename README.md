@@ -1,178 +1,126 @@
-\<!-- ================= HEADER ================= -->
+# Hi 👋, I'm Maturu Thrissaptha Reddy
 
-\<div align="center">
+### Frontend Developer | Computer Science Engineer | Python & Machine Learning Enthusiast
 
-\<img src="[https://capsule-render.vercel.app/api?type=waving&color=0:0F2C59,45:2563EB,100:06B6D4&height=210&section=header&text=Maturu%20Thrissaptha%20Reddy&fontSize=36&fontColor=ffffff&fontAlignY=38&desc=Frontend%20Developer%20%7C%20Python%20%7C%20Machine%20Learning&descAlignY=60&descSize=16](https://capsule-render.vercel.app/api?type=waving\&color=0:0F2C59,45:2563EB,100:06B6D4\&height=210\&section=header\&text=Maturu%20Thrissaptha%20Reddy\&fontSize=36\&fontColor=ffffff\&fontAlignY=38\&desc=Frontend%20Developer%20%7C%20Python%20%7C%20Machine%20Learning\&descAlignY=60\&descSize=16)" width="100%" />
+🎓 B.Tech Computer Science and Engineering (2022–2026)  
+💡 Passionate about Software Development, Frontend Technologies and Machine Learning
 
-\<h2>Hi there! 👋 I'm Thrissaptha Reddy\</h2>
-
-### Frontend Developer | Computer Science Engineer
-
-\<p>   \<a href="[https://github.com/Vyshu1241](https://github.com/Vyshu1241)">     \<img src="[https://img.shields.io/badge/GitHub-Vyshu1241-181717?style=for-the-badge&logo=github](https://img.shields.io/badge/GitHub-Vyshu1241-181717?style=for-the-badge\&logo=github)" />   \</a>   \<a href="[https://www.linkedin.com/in/thrissaptha-reddy-2180022b0/](https://www.linkedin.com/in/thrissaptha-reddy-2180022b0/)">     \<img src="[https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge\&logo=linkedin)" />   \</a>   \<a href="[https://www.hackerrank.com/profile/thrissaptha1241](https://www.hackerrank.com/profile/thrissaptha1241)">     \<img src="[https://img.shields.io/badge/HackerRank-Profile-2EC866?style=for-the-badge&logo=hackerrank&logoColor=white](https://img.shields.io/badge/HackerRank-Profile-2EC866?style=for-the-badge\&logo=hackerrank\&logoColor=white)" />   \</a> \</p>
-
-*Passionate about building applications, exploring technology and solving real-world problems.*
-
-\</div>
+[![GitHub](https://img.shields.io/badge/GitHub-Vyshu1241-181717?style=flat&logo=github)](https://github.com/Vyshu1241)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-blue?style=flat&logo=linkedin)](https://www.linkedin.com/in/thrissaptha-reddy-2180022b0/)
+[![HackerRank](https://img.shields.io/badge/HackerRank-Profile-2EC866?style=flat&logo=hackerrank)](https://www.hackerrank.com/profile/thrissaptha1241)
 
 ---
 
-## 👩‍💻 About Me
+## 👨‍💻 About Me
 
-```python
-class Developer:
-    def __init__(self):
-        self.name = "Thrissaptha Reddy"
-        self.role = "Frontend Developer"
-        self.education = "B.Tech - Computer Science"
-        self.university = "Vel Tech University"
-        self.cgpa = 8.3
-        self.languages = ["Python", "Java", "JavaScript"]
-        self.interests = [
-            "Frontend Development",
-            "Machine Learning",
-            "Problem Solving"
-        ]
-
-    def introduce(self):
-        return "Always learning, building and growing!"
-
-me = Developer()
-print(me.introduce())
-```
-
-- 🎓 B.Tech in Computer Science and Engineering.
-- 💻 Strong foundation in Python, SQL and web technologies.
-- 🤖 Interested in Machine Learning and intelligent applications.
-- 🌱 Continuously learning and improving my development skills.
-- 🏆 Published an IEEE Xplore research paper.
-- 🎯 Aspiring to contribute to impactful software solutions.
+- 🎓 B.Tech graduate in Computer Science and Engineering (2026)
+- 💻 Interested in Frontend Development and Software Engineering.
+- 🐍 Proficient in Python and familiar with Java.
+- 🌐 Skilled in HTML5, CSS3 and JavaScript.
+- 🤖 Interested in Machine Learning and Data Science.
+- 🏆 Published a research paper in IEEE Xplore.
+- 🌱 Always learning new technologies and improving my problem-solving skills.
 
 ---
 
-## 🛠️ Technical Skills
+## 🛠️ Tech Stack
 
-\<div align="center">
+### Programming Languages
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
 
-**Programming Languages**
+### Frontend Development
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
 
-\<img src="[https://skillicons.dev/icons?i=python,java,js](https://skillicons.dev/icons?i=python,java,js)" />
+### Libraries & Frameworks
+![NumPy](https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white)
+![Pandas](https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white)
+![Matplotlib](https://img.shields.io/badge/Matplotlib-11557C?style=for-the-badge&logo=python&logoColor=white)
+![Scikit Learn](https://img.shields.io/badge/Scikit--Learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white)
 
-**Frontend Development**
+### Database
+![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
+![SQLite](https://img.shields.io/badge/SQLite-003B57?style=for-the-badge&logo=sqlite&logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white)
 
-\<img src="[https://skillicons.dev/icons?i=html,css,bootstrap](https://skillicons.dev/icons?i=html,css,bootstrap)" />
-
-**Databases**
-
-\<img src="[https://skillicons.dev/icons?i=mysql,sqlite,postgres](https://skillicons.dev/icons?i=mysql,sqlite,postgres)" />
-
-**Tools & Platforms**
-
-\<img src="[https://skillicons.dev/icons?i=vscode,git,github](https://skillicons.dev/icons?i=vscode,git,github)" />
-
-\</div>
-
-**Libraries & Machine Learning**
-
-`NumPy` · `Pandas` · `Matplotlib` · `Scikit-learn` · `OpenCV`
-
-**Core Concepts**
-
-`Object-Oriented Programming` · `Machine Learning` · `Data Preprocessing`
+### Tools
+![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
+![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white)
 
 ---
 
 ## 🚀 Featured Projects
 
-### 🏥 1. Personalized Medical Recommendation System
+### 1️⃣ Medical Recommendation System
 
-A machine-learning-based healthcare recommendation system designed to provide personalized health suggestions using user health data.
+A machine learning-based healthcare recommendation system designed to provide personalized health suggestions using user health data.
 
-**Key Contributions**
-
-- Developed a machine learning-based health recommendation system.
+- Developed a healthcare recommendation system using machine learning.
 - Performed data preprocessing and feature engineering.
-- Trained machine learning models to improve recommendation accuracy and reliability.
+- Implemented model training to improve recommendation accuracy and reliability.
 
-**Tech Stack:** Python · Pandas · NumPy · Scikit-learn · Machine Learning
+**Tech Stack:** Python, Machine Learning, Pandas, NumPy, Scikit-learn
 
-\<p> \<a href="[https://github.com/Vyshu1241/MedSupply_Rescue](https://github.com/Vyshu1241/MedSupply_Rescue)"> \<img src="[https://img.shields.io/badge/View%20Project-2563EB?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/View%20Project-2563EB?style=for-the-badge\&logo=github\&logoColor=white)" /> \</a> \</p>
+### 2️⃣ Smart Attendance System
 
-### 📸 2. Smart Attendance System
+An automated attendance tracking application using face recognition technology.
 
-An automated attendance tracking application using face recognition to reduce manual attendance management.
-
-**Key Contributions**
-
-- Developed a face-recognition-based attendance system.
+- Developed a smart attendance system using Python and OpenCV.
 - Implemented real-time face detection and recognition.
 - Automated attendance logging and record management.
 
-**Tech Stack:** Python · OpenCV · Face Recognition
+**Tech Stack:** Python, OpenCV, Face Recognition
 
 ---
 
-## 📚 Research Publication
+## 🎓 Education
 
-### Personalized Medical Recommendation System Using Collaborative Filtering
+**B.Tech – Computer Science and Engineering**
 
-- Published a research paper in **IEEE Xplore**.
-- Explored collaborative filtering techniques for personalized medical recommendations.
-- Focused on applying machine learning to healthcare recommendation systems.
+Vel Tech Rangarajan Dr. Sagunthala R&D Institute of Science and Technology
+
+📅 2022 – 2026  
+📊 CGPA: 8.3/10.0
 
 ---
 
-## 🏅 Certifications
+## 🏆 Achievements
+
+- 📄 Published research paper titled *Personalized Medical Recommendation System Using Collaborative Filtering* in IEEE Xplore.
+- 💻 Solved coding problems on LeetCode and HackerRank.
+- 🚀 Participated in technical workshops, webinars and group discussions.
+
+---
+
+## 📜 Certifications
 
 - Introduction to Cybersecurity
 - Data Structures and Algorithms using Python – Part 1
 
 ---
 
-## 🌟 Achievements
-
-- 📖 Published a research paper in IEEE Xplore.
-- 💡 Solved coding problems on LeetCode and HackerRank.
-- 🤝 Participated in technical workshops, webinars and group discussions.
-- 🚀 Continuously developing problem-solving and technical skills.
-
----
-
 ## 📊 GitHub Statistics
 
-\<div align="center">
+![GitHub Stats](https://github-readme-stats.vercel.app/api?username=Vyshu1241&show_icons=true&theme=tokyonight&hide_border=true)
 
-\<img width="48%" src="[https://github-readme-stats.vercel.app/api?username=Vyshu1241&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=38BDF8&icon_color=06B6D4](https://github-readme-stats.vercel.app/api?username=Vyshu1241\&show_icons=true\&theme=tokyonight\&hide_border=true\&bg_color=0D1117\&title_color=38BDF8\&icon_color=06B6D4)" />
-
-\<img width="48%" src="[https://github-readme-stats.vercel.app/api/top-langs/?username=Vyshu1241&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=38BDF8](https://github-readme-stats.vercel.app/api/top-langs/?username=Vyshu1241\&layout=compact\&theme=tokyonight\&hide_border=true\&bg_color=0D1117\&title_color=38BDF8)" />
-
-\<br/>\<br/>
-
-\<img width="75%" src="[https://streak-stats.demolab.com?user=Vyshu1241&theme=tokyonight&hide_border=true&background=0D1117&ring=38BDF8&fire=06B6D4&currStreakLabel=38BDF8](https://streak-stats.demolab.com?user=Vyshu1241\&theme=tokyonight\&hide_border=true\&background=0D1117\&ring=38BDF8\&fire=06B6D4\&currStreakLabel=38BDF8)" />
-
-\</div>
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=Vyshu1241&layout=compact&theme=tokyonight&hide_border=true)
 
 ---
 
 ## 🤝 Connect With Me
 
-\<div align="center">
+📧 **Email:** thrissaptha1241@gmail.com
 
-\<a href="[https://github.com/Vyshu1241](https://github.com/Vyshu1241)"> \<img src="[https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github](https://img.shields.io/badge/GitHub-181717?style=for-the-badge\&logo=github)" /> \</a>
+💼 **LinkedIn:** [Thrissaptha Reddy](https://www.linkedin.com/in/thrissaptha-reddy-2180022b0/)
 
-\<a href="[https://www.linkedin.com/in/thrissaptha-reddy-2180022b0/](https://www.linkedin.com/in/thrissaptha-reddy-2180022b0/)"> \<img src="[https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge\&logo=linkedin)" /> \</a>
+💻 **HackerRank:** [thrissaptha1241](https://www.hackerrank.com/profile/thrissaptha1241)
 
-\<a href="[https://www.hackerrank.com/profile/thrissaptha1241](https://www.hackerrank.com/profile/thrissaptha1241)"> \<img src="[https://img.shields.io/badge/HackerRank-2EC866?style=for-the-badge&logo=hackerrank&logoColor=white](https://img.shields.io/badge/HackerRank-2EC866?style=for-the-badge\&logo=hackerrank\&logoColor=white)" /> \</a>
+🐙 **GitHub:** [Vyshu1241](https://github.com/Vyshu1241)
 
-\<a href="mailto\:thrissaptha1241\@gmail.com">
-\<img src="[https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white](https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge\&logo=gmail\&logoColor=white)" />
-\</a>
+---
 
-\<br/>\<br/>
+⭐ *Always learning, building and growing!* 
 
-### 💙 Thanks for visiting my profile!
-
-**"Learning never stops. Every project is another opportunity to grow."**
-
-\<img src="[https://capsule-render.vercel.app/api?type=waving&color=0:06B6D4,50:2563EB,100:0F2C59&height=120&section=footer](https://capsule-render.vercel.app/api?type=waving\&color=0:06B6D4,50:2563EB,100:0F2C59\&height=120\&section=footer)" width="100%" />
-
-\</div>
